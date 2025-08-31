@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neeraj Plastic - Acupressure Products</title>
+    <style>
+        /* Basic Reset and Global Styles */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            background-color: #e9ecef;
+            color: #495057;
+            scroll-behavior: smooth;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+            overflow: hidden;
+        }
+
+        /* Header Section */
+        header {
+            background: #007bff;
+            color: #fff;
+            padding: 1rem 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        .logo {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        .tagline {
+            margin-top: 0;
+            font-size: 1.2rem;
+            font-weight: 300;
+        }
+
+        header nav ul {
+            padding: 0;
+            list-style: none;
+            display: flex;
+            justify-content: center;
+        }
+
+        header nav li {
+            margin: 0 15px;
+        }
+
+        header nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        header nav a:hover {
+            color: #d1d1d1;
+        }
+
+        /* Sections */
+        section {
+            padding: 4rem 0;
+            text-align: center;
+        }
+
+        section:nth-of-type(odd) {
+            background: #f8f9fa;
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            color: #007bff;
+        }
+
+        /* Product Section */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .product-item {
+            background: #fff;
+            border-radius: 10px;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .product-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-item img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .product-item h3 {
+            font-size: 1.4rem;
+            margin: 0 0 10px;
+        }
+
+        .product-item .price {
+            font-weight: bold;
+            color: #007bff;
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+        }
+
+        .buy-link {
+            display: inline-block;
+            background: #007bff;
+            color: #fff;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s ease;
+        }
+
+        .buy-link:hover {
+            background: #0056b3;
+        }
+
+        /* Contact Section */
+        .contact-info {
+            max-width: 600px;
+            margin: auto;
+            text-align: left;
+            background: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .contact-info p {
+            margin: 10px 0;
+        }
+
+        /* Footer Section */
+        footer {
+            background: #343a40;
+            color: #fff;
+            text-align: center;
+            padding: 1.5rem 0;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1 class="logo">Neeraj Plastic</h1>
+            <p class="tagline">Your Partner in Acupressure Wellness</p>
+            <nav>
+                <ul>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="products">
+        <div class="container">
+            <h2>Our Products</h2>
+            <div class="product-grid">
+                <div class="product-item">
+                    <img src="https://via.placeholder.com/400x300.png?text=Acupressure+Mat" alt="Acupressure Mat">
+                    <h3>Acupressure Mat</h3>
+                    <p class="price">₹500</p>
+                    <a href="#" target="_blank" class="buy-link">Buy Now</a>
+                </div>
+                <div class="product-item">
+                    <img src="https://via.placeholder.com/400x300.png?text=Acupressure+Roller" alt="Acupressure Roller">
+                    <h3>Acupressure Roller</h3>
+                    <p class="price">₹450</p>
+                    <a href="#" class="buy-link">Buy Now</a>
+                </div>
+                <div class="product-item">
+                    <img src="https://via.placeholder.com/400x300.png?text=Acupressure+Slippers" alt="Acupressure Slippers">
+                    <h3>Acupressure Slippers</h3>
+                    <p class="price">₹600</p>
+                    <a href="#" class="buy-link">Buy Now</a>
+                </div>
+                <div class="product-item">
+                    <img src="https://m.media-amazon.com/images/I/71N7e4vP5rL._AC_SX679_.jpg" alt="Acupressure Spike Mat">
+                    <h3>Acupressure Spike Mat</h3>
+                    <p class="price">₹850</p>
+                    <a href="#" class="buy-link">Buy Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2>About Us</h2>
+            <p>Neeraj Plastic is a leading provider of high-quality acupressure products, dedicated to promoting health and wellness. Our mission is to make effective and affordable wellness tools accessible to everyone.</p>
+            <p>We believe in the power of traditional techniques combined with modern manufacturing to create products that support your well-being. Explore our range of products and start your journey to a healthier life today.</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <p>For any inquiries or business opportunities, please feel free to reach out to us!</p>
+            <div class="contact-info">
+                <p><strong>Email:</strong> contact@neerajplastic.com</p>
+                <p><strong>Phone:</strong> +91 12345 67890</p>
+                <p><strong>Address:</strong> 123 Acupressure Lane, Industrial Area, Your City, India</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Neeraj Plastic. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Smooth scrolling for navigation links
+            const navLinks = document.querySelectorAll('header nav a');
+
+            navLinks.forEach(link => {
+                link.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const targetId = link.getAttribute('href');
+                    const targetSection = document.querySelector(targetId);
+
+                    if (targetSection) {
+                        window.scrollTo({
+                            top: targetSection.offsetTop - 50, // Adjust for the fixed header
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
